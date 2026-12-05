@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build outputs
+dist/
+frontend/dist/
+build/
+*.egg-info/
+__pycache__/
+*.pyc
+*.pyo
+
+# Python virtualenv
+venv/
+env/
+.venv/
+
+# Environment variables — NEVER COMMIT THESE
+.env
+.env.local
+.env.production
+backend/.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Uploads
+backend/uploads/
+backend/temp/
+
+# Test coverage
+coverage/
+.coverage
+htmlcov/
+
+# Type checking
+*.tsbuildinfo

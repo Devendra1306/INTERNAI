@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+:root {
+  --magenta: #D946EF;
+  --magenta-deep: #C026D3;
+  --pink-accent: #F472B6;
+  --pink-light: #FDF2F8;
+  --border: #E5E7EB;
+}
+
+* {
+  border-color: #E5E7EB;
+}
+
+body {
+  background-color: #FFFFFF;
+  color: #18181B;
+  font-family: 'Inter', 'Plus Jakarta Sans', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.bg-gradient-magenta {
+  background-image: linear-gradient(135deg, #D946EF, #F472B6);
+}
+
+.shadow-magenta {
+  box-shadow: 0 4px 20px rgba(217, 70, 239, 0.25);
+}
+
+.shadow-card {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.shadow-card-hover {
+  box-shadow: 0 4px 12px rgba(217, 70, 239, 0.12), 0 2px 4px rgba(0, 0, 0, 0.06);
+}
+
+.btn-primary {
+  background-color: #D946EF;
+  color: #FFFFFF;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  transition: all 0.2s ease-in-out;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-primary:hover {
+  background-color: #C026D3;
+  box-shadow: 0 4px 20px rgba(217, 70, 239, 0.25);
+}
+
+.btn-secondary {
+  border: 1px solid #E5E7EB;
+  background-color: #FFFFFF;
+  color: #18181B;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  transition: all 0.2s ease-in-out;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-secondary:hover {
+  background-color: #FAFAFC;
+}
+
+@keyframes floatAnim {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.animate-float {
+  animation: floatAnim 4s ease-in-out infinite;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #FAFAFC;
+}
+::-webkit-scrollbar-thumb {
+  background: #E5E7EB;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D946EF;
+}
